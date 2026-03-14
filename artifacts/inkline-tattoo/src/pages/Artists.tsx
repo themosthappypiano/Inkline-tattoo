@@ -136,7 +136,7 @@ function ArtistGallery({ artist, onBack }: { artist: any; onBack: () => void }) 
             {artist.bio}
           </p>
           <a
-            href={`https://instagram.com/${artist.instagram.replace("@", "")}`}
+            href="https://www.instagram.com/inklinetattoosanantonio/"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-block mt-4 text-[#FFB347] hover:text-[#FF4500] transition-colors"
@@ -273,7 +273,7 @@ export default function Artists() {
                   {artist.bio}
                 </p>
                 <a
-                  href={`https://instagram.com/${artist.instagram.replace("@", "")}`}
+                  href="https://www.instagram.com/inklinetattoosanantonio/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="mt-3 text-xs font-semibold hover:text-[#FFB347] transition-colors"

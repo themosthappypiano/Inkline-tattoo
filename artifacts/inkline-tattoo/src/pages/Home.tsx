@@ -38,6 +38,24 @@ const reviews = [
   },
 ];
 
+const galleryShowcaseImages = [
+  "https://i.postimg.cc/ZKX8Q1PT/491459865-2043201496171593-4993426047389188550-n.jpg",
+  "https://i.postimg.cc/Qd5QZ0Sx/503822244-1206700620916526-642748985563295270-n.jpg",
+  "https://i.postimg.cc/NjT6vpbB/504124829-758530780036248-7635589870282750775-n.jpg",
+  "https://i.postimg.cc/k4Cwpkd0/seethebadaddiction-2025-06-07T165213-000Z.jpg",
+  "https://i.postimg.cc/B63NVd03/seethebadaddiction-2025-07-19T181432-000Z.jpg",
+  "https://i.postimg.cc/tTbDMLjj/seethebadaddiction-2025-08-05T214833-000Z.jpg",
+  "https://i.postimg.cc/mrG9c2zZ/alvarez-1045-2024-10-01T174055-000Z.jpg",
+  "https://i.postimg.cc/9XhjtGQF/alvarez-1045-2024-10-01T174055-000Z-1.jpg",
+  "https://i.postimg.cc/L6vz3xtG/alvarez-1045-2024-10-01T174055-000Z-2.jpg",
+  "https://i.postimg.cc/XqPdCX51/lets-molina-tattoo-2024-10-01T174136-000Z.jpg",
+  "https://i.postimg.cc/dtLQGS7B/lets-molina-tattoo-2024-10-01T174136-000Z-1.jpg",
+  "https://i.postimg.cc/wTkpqx0m/lets-molina-tattoo-2024-10-01T174136-000Z-2.jpg",
+  "https://i.postimg.cc/KYT3dTyL/bigdogtatt-2024-10-01T174214-000Z.jpg",
+  "https://i.postimg.cc/3NqQZkcm/bigdogtatt-2024-11-04T195814-000Z.jpg",
+  "https://i.postimg.cc/15ktKBZw/bigdogtatt-2024-12-09T194107-000Z.jpg",
+];
+
 function StarRating({ count }: { count: number }) {
   return (
     <div className="flex gap-0.5">
@@ -119,6 +137,37 @@ function HeroVideoBackground() {
   );
 }
 
+function GalleryShowcase() {
+  const loopedImages = [...galleryShowcaseImages, ...galleryShowcaseImages];
+
+  return (
+    <section className="py-14 relative overflow-hidden" style={{ background: "#111111" }}>
+      <div className="max-w-7xl mx-auto px-4 mb-6">
+        <h2 className="font-oswald text-4xl md:text-5xl tracking-wider font-semibold text-center" style={{ color: "#FF4500" }}>
+          Gallery
+        </h2>
+        <p className="text-center mt-2 text-sm md:text-base" style={{ color: "rgba(255,245,224,0.72)" }}>
+          Fresh work from our artists, always moving.
+        </p>
+      </div>
+
+      <div className="gallery-marquee">
+        <div className="gallery-marquee-track">
+          {loopedImages.map((image, index) => (
+            <div key={`${image}-${index}`} className="gallery-marquee-item">
+              <img
+                src={image}
+                alt={`Gallery showcase ${index + 1}`}
+                className="w-full h-full object-cover"
+              />
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
+
 export default function Home() {
   return (
     <main>
@@ -143,7 +192,7 @@ export default function Home() {
           <img
             src="/logo.png"
             alt="Inkline Tattoo"
-            className="h-64 w-auto mx-auto object-contain -mt-24"
+            className="h-64 w-auto mx-auto object-contain -mt-24 relative top-8 md:top-0"
             style={{ filter: "drop-shadow(0 0 30px rgba(255,69,0,0.7))" }}
           />
 
@@ -208,7 +257,7 @@ export default function Home() {
 
       {/* TRUST BAR */}
       <section
-        className="py-6 border-y"
+        className="hidden md:block py-6 border-y"
         style={{
           background: "#181818",
           borderColor: "rgba(255,69,0,0.3)",
@@ -240,6 +289,8 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      <GalleryShowcase />
 
       {/* REVIEWS */}
       <section 

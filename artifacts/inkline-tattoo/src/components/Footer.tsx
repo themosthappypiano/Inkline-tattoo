@@ -67,7 +67,7 @@ export default function Footer() {
               <p>📞 <a href="tel:+12105550199" className="hover:text-[#FF4500]">(210) 555-0199</a></p>
               <p>📧 <a href="mailto:info@inklinetattoo.com" className="hover:text-[#FF4500]">info@inklinetattoo.com</a></p>
               <a
-                href="https://instagram.com/inklinetattoo"
+                href="https://www.instagram.com/inklinetattoosanantonio/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 mt-2 px-4 py-2 rounded font-bold text-sm"
@@ -76,7 +76,7 @@ export default function Footer() {
                   color: "#fff",
                 }}
               >
-                📸 @inklinetattoo
+                📸 @inklinetattoosanantonio
               </a>
             </div>
           </div>

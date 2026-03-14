@@ -92,7 +92,7 @@ function PiercerGallery({ piercer, onBack }: { piercer: any; onBack: () => void 
             💡 {piercer.note}
           </div>
           <a
-            href={`https://instagram.com/${piercer.instagram.replace("@", "")}`}
+            href="https://www.instagram.com/inklinetattoosanantonio/"
             target="_blank"
             rel="noopener noreferrer"
             className="block mt-4 text-[#FFB347] hover:text-[#FF4500] transition-colors"
@@ -219,7 +219,7 @@ export default function Piercers() {
                   {piercer.specialty}
                 </p>
                 <a
-                  href={`https://instagram.com/${piercer.instagram.replace("@", "")}`}
+                  href="https://www.instagram.com/inklinetattoosanantonio/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-xs hover:text-[#FF4500] transition-colors mb-4"

@@ -45,13 +45,13 @@ export default function Specials() {
                   </p>
                   <div className="flex flex-col sm:flex-row gap-4">
                     <a
-                      href="https://instagram.com/inklinetattoo"
+                      href="https://www.instagram.com/inklinetattoosanantonio/"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="btn-primary-neon px-8 py-4 rounded font-bold text-lg tracking-wider uppercase text-center text-white"
                       style={{ background: "#FF4500" }}
                     >
-                      Follow @inklinetattoo
+                      Follow @inklinetattoosanantonio
                     </a>
                     <Link
                       href="/book"
@@ -93,7 +93,7 @@ export default function Specials() {
             Follow us on Instagram — it's the only place we announce events.
           </p>
           <a
-            href="https://instagram.com/inklinetattoo"
+            href="https://www.instagram.com/inklinetattoosanantonio/"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-3 px-8 py-4 rounded font-bold text-lg tracking-wider uppercase"
@@ -102,7 +102,7 @@ export default function Specials() {
               color: "#fff",
             }}
           >
-            📸 @inklinetattoo on Instagram
+            📸 @inklinetattoosanantonio on Instagram
           </a>
         </div>
       </div>

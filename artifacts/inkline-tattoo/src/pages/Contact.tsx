@@ -85,13 +85,13 @@ export default function Contact() {
                   <div>
                     <p className="font-bold" style={{ color: "#FFF5E0" }}>Instagram</p>
                     <a
-                      href="https://instagram.com/inklinetattoo"
+                      href="https://www.instagram.com/inklinetattoosanantonio/"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="text-sm mt-1 hover:text-[#FF4500] transition-colors"
                       style={{ color: "rgba(255,245,224,0.7)" }}
                     >
-                      @inklinetattoo
+                      @inklinetattoosanantonio
                     </a>
                     <p className="text-xs mt-1" style={{ color: "rgba(255,245,224,0.45)" }}>Best way to stay updated on events!</p>
                   </div>
@@ -101,7 +101,7 @@ export default function Contact() {
 
             {/* Instagram CTA */}
             <a
-              href="https://instagram.com/inklinetattoo"
+              href="https://www.instagram.com/inklinetattoosanantonio/"
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center gap-4 rounded-2xl p-6 border transition-all hover:border-[#FF4500]"
@@ -112,7 +112,7 @@ export default function Contact() {
             >
               <span className="text-4xl">📸</span>
               <div>
-                <p className="font-bold" style={{ color: "#FFF5E0" }}>@inklinetattoo</p>
+                <p className="font-bold" style={{ color: "#FFF5E0" }}>@inklinetattoosanantonio</p>
                 <p className="text-sm mt-0.5" style={{ color: "rgba(255,245,224,0.6)" }}>
                   Follow for flash previews, $10 piercing day alerts, and Friday the 13th announcements
                 </p>

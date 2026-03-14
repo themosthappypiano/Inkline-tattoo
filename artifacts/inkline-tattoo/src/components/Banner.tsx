@@ -7,13 +7,13 @@ export default function Banner() {
       <span style={{ color: "#FFB347" }}>
         🔥 Follow us for $10 Piercing Days + Special Events —
         <a
-          href="https://instagram.com/inklinetattoo"
+          href="https://www.instagram.com/inklinetattoosanantonio/"
           target="_blank"
           rel="noopener noreferrer"
           className="underline ml-1 font-bold"
           style={{ color: "#FFFFFF" }}
         >
-          @inklinetattoo
+          @inklinetattoosanantonio
         </a>
       </span>
     </div>

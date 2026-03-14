@@ -146,7 +146,7 @@ export default function Gallery() {
             See hundreds more pieces on our Instagram
           </p>
           <a
-            href="https://instagram.com/inklinetattoo"
+            href="https://www.instagram.com/inklinetattoosanantonio/"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 px-8 py-4 rounded font-bold text-lg tracking-wider uppercase"
@@ -155,7 +155,7 @@ export default function Gallery() {
               color: "#fff",
             }}
           >
-            📸 Follow @inklinetattoo
+            📸 Follow @inklinetattoosanantonio
           </a>
         </div>
       </div>
