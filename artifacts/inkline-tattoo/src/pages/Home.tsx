@@ -39,21 +39,14 @@ const reviews = [
 ];
 
 const galleryShowcaseImages = [
-  "https://i.postimg.cc/ZKX8Q1PT/491459865-2043201496171593-4993426047389188550-n.jpg",
-  "https://i.postimg.cc/Qd5QZ0Sx/503822244-1206700620916526-642748985563295270-n.jpg",
-  "https://i.postimg.cc/NjT6vpbB/504124829-758530780036248-7635589870282750775-n.jpg",
-  "https://i.postimg.cc/k4Cwpkd0/seethebadaddiction-2025-06-07T165213-000Z.jpg",
-  "https://i.postimg.cc/B63NVd03/seethebadaddiction-2025-07-19T181432-000Z.jpg",
-  "https://i.postimg.cc/tTbDMLjj/seethebadaddiction-2025-08-05T214833-000Z.jpg",
-  "https://i.postimg.cc/mrG9c2zZ/alvarez-1045-2024-10-01T174055-000Z.jpg",
-  "https://i.postimg.cc/9XhjtGQF/alvarez-1045-2024-10-01T174055-000Z-1.jpg",
-  "https://i.postimg.cc/L6vz3xtG/alvarez-1045-2024-10-01T174055-000Z-2.jpg",
-  "https://i.postimg.cc/XqPdCX51/lets-molina-tattoo-2024-10-01T174136-000Z.jpg",
-  "https://i.postimg.cc/dtLQGS7B/lets-molina-tattoo-2024-10-01T174136-000Z-1.jpg",
-  "https://i.postimg.cc/wTkpqx0m/lets-molina-tattoo-2024-10-01T174136-000Z-2.jpg",
-  "https://i.postimg.cc/KYT3dTyL/bigdogtatt-2024-10-01T174214-000Z.jpg",
-  "https://i.postimg.cc/3NqQZkcm/bigdogtatt-2024-11-04T195814-000Z.jpg",
-  "https://i.postimg.cc/15ktKBZw/bigdogtatt-2024-12-09T194107-000Z.jpg",
+  "https://i.postimg.cc/Xq1Mf9P7/639493941-779406698555952-6708646740387547561-n.jpg",
+  "https://i.postimg.cc/mkpxY7nt/645758351-1408158990791435-6850948833402297424-n.jpg",
+  "https://i.postimg.cc/fyq4cYP3/bigdogtatt-2026-02-23T181212-000Z(1).jpg",
+  "https://i.postimg.cc/c1FNGNLm/bigdogtatt-2026-03-04T015421-000Z-1(1).jpg",
+  "https://i.postimg.cc/v80dwdZ2/bigdogtatt-2026-03-10T235424-000Z-1.jpg",
+  "https://i.postimg.cc/HW6C1CkS/lets-molina-tattoo-2023-12-15T101829-000Z.jpg",
+  "https://i.postimg.cc/ZYwhzh5Q/lets-molina-tattoo-2025-11-12T204159-000Z-2.jpg",
+  "https://i.postimg.cc/44WTRT3k/lets-molina-tattoo-2026-03-02T183811-000Z.jpg",
 ];
 
 function StarRating({ count }: { count: number }) {
@@ -192,7 +185,7 @@ export default function Home() {
           <img
             src="/logo.png"
             alt="Inkline Tattoo"
-            className="h-64 w-auto mx-auto object-contain -mt-24 relative top-8 md:top-0"
+            className="h-64 w-auto mx-auto object-contain -mt-24 relative top-10 md:top-0"
             style={{ filter: "drop-shadow(0 0 30px rgba(255,69,0,0.7))" }}
           />
 
