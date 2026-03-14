@@ -1,0 +1,9 @@
+staticSites:
+  - name: inkline-tattoo
+    rootDir: artifacts/inkline-tattoo
+    buildCommand: pnpm install --frozen-lockfile && pnpm build
+    publishPath: dist/public
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html
